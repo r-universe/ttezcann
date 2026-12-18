@@ -1,5 +1,8 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/ttezcann/ttezcann.r-universe.dev
 	branch = HEAD
+[submodule "qualia"]
+	path = qualia
+	url = https://github.com/ttezcann/qualia
+	branch = *release

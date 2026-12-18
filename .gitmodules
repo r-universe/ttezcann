@@ -5,4 +5,4 @@
 [submodule "qualia"]
 	path = qualia
 	url = https://github.com/ttezcann/qualia
-	branch = v0.1.1
+	branch = v0.1.2
